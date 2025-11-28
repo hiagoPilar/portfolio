@@ -10,7 +10,7 @@ import {
 } from "@react95/icons";
 import { useEffect, useState } from "react";
 import Shutdown from "./Shutdown";
-import { useWindowsStore } from "../store/windows";
+import { useWindowsStore } from "../../store/windows";
 
 function Clock() {
   const [time, setTime] = useState(new Date());

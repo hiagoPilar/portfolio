@@ -19,42 +19,6 @@ body,
   position: relative;
 }
 
-.main-content {
-  flex: 1;
-  background-image: url(assets/backgroundTelaInicial.png);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  z-index: 100;
-  padding-bottom: 40px;
-}
-
-.home-content {
-  color: white;
-  text-align: center;
-}
-
-.home-content h1 {
-  font-size: 3rem;
-  margin-bottom: 1rem;
-}
-
-.home-content p {
-  font-size: 1.5rem;
-  margin-bottom: 2rem;
-}
-
-.home-content button {
-  background: #61dafb;
-  color: black;
-  padding: 12px 30px;
-  border: none;
-  border-radius: 5px;
-  font-size: 1.1rem;
-  cursor: pointer;
-}
-
 .taskbar {
   position: fixed;
   bottom: 0;
@@ -62,8 +26,6 @@ body,
   width: 100%;
   height: 40px;
   z-index: 1000;
-
-  /* Remove qualquer chance de crescer */
   display: flex;
   align-items: center;
   justify-content: space-between;
