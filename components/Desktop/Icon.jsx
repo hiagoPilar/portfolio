@@ -19,7 +19,7 @@ export default function Icon({ label, icon, onDoubleClick, className = "" }) {
       role="button"
     >
       <div className="thumb" aria-hidden>
-        {icon || <div style={{ fontSize: 26 }}>🖥️</div>}
+        {icon}
       </div>
       <span>{label}</span>
     </div>

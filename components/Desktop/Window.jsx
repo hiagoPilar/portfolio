@@ -19,7 +19,6 @@ export default function Window({
   id,
   title,
   onClose,
-  onMinimize,
   onFocus,
   position,
   children,
@@ -49,29 +48,7 @@ export default function Window({
     >
       {/* clicar na barra vai focar tambem */}
       <div style={{ cursor: "grab" }} onMouseDown={() => onFocus(id)}>
-        {/* Titlebar igual às janelas 95 */}
-
         <div style={{ fontWeight: "bold" }}>{title}</div>
-
-        {/* botao de minimizar */}
-        <button
-          onClick={() => onMinimize(id)}
-          style={{
-            width: "16px",
-            height: "16px",
-            background: "#C0C0C0",
-            borderTop: "1px solid #FFFFFF",
-            borderLeft: "1px solid #FFFFFF",
-            borderRight: "1px solid #000000",
-            borderBottom: "1px solid #000000",
-            fontSize: "10px",
-            fontWeight: "bold",
-            fontFamily: "MS Sans Serif",
-            cursor: "pointer",
-          }}
-        >
-          _
-        </button>
       </div>
 
       {/* conteudo interno */}

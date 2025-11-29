@@ -11,37 +11,37 @@
 }
 
 .desktop-area {
-  flex: 1;
-  position: relative;
-  padding: 16px;
+  display: flex;
+  justify-content: space-between; /* separa as colunas nas extremidades */
+  height: 100%; /* ocupa a área do desktop */
+  align-items: flex-start; /* alinha ao topo */
 }
 
-.icons-grid {
+.icons-left,
+.icons-right {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 20px;
 }
 
 .icon {
-  width: 70px;
+  width: 80px;
   text-align: center;
   cursor: pointer;
   user-select: none;
 }
 
 .icon .thumb {
-  width: 48px;
-  height: 48px;
-  background: silver;
-  border: 2px outset white;
+  width: 80px;
+  height: 80px;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
 .icon span {
-  margin-top: 5px;
   font-size: 11px;
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.4);
   color: white;
   display: block;
 }
@@ -57,7 +57,7 @@
 }
 
 .titlebar {
-  height: 24px;
+  height: 28px;
   background: navy;
   color: white;
   padding: 2px 4px;
